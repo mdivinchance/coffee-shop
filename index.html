@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novaterra Coffee Shop</title>
+    <!-- Linking Fonts Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Linking social link icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <nav class="navbar section-content">
+         <a href="#" class="nav-logo">
+            <h2 class="logo-text">Novaterra Coffee</h2>
+         </a>
+         <ul class="nav-menu">
+            <button id="menu-close-button" class="fas fa-times"></button>
+            <li class="nav-item">
+                <a href="#" class="nav-link" data-i18n="nav.home">Home</a>
+            </li>
+                <li class="nav-item">
+                <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+            </li>
+                <li class="nav-item">
+                <a href="#menu" class="nav-link" data-i18n="nav.menu">Menu</a>
+
+                <li class="nav-item">
+                <a href="#gallery" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+            </li>
+                <li class="nav-item">
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+            </li>
+         </ul>
+
+          <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+         <section class="hero-section">
+            <div class="section-content">
+                <div class="hero-details">
+                <h2 class="title" data-i18n="hero.title">Best Coffee</h2>
+                <h3 class="subtitle" data-i18n="hero.subtitle">Treat yourself to a great day with our special coffee!</h3>
+                <p class="description" data-i18n="hero.description">Discover our coffee sanctuary, where flavor tells a story and every cup awakens joy</p>
+
+                <div class="buttons">
+                 <a href="#menu" class="button order-now" data-i18n="hero.bookNow">Book Now</a>
+                 <a href="#contact" class="button contact-us" data-i18n="hero.contactUs">Contact Us</a>
+                </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="coffee-hero-section.png" alt="Hero" class="hero-image">
+                </div>
+            </div>
+         </section>
+
+         <!-- About section -->
+          <section class="about-section" id="about">
+            <div class="section-content">
+                <div class="about-image-wrapper">
+                    <img src="about-image.jpg" alt="About" class="about-image">
+                </div>
+                <div class="about-details">
+                    <h2 class="section-title" data-i18n="about.title">About Us</h2>
+                    <p class="text" data-i18n="about.description">We are passionate about serving the finest coffee experience. Our journey began with a simple mission: to bring people together over exceptional coffee.</p>
+                        <div class="social-link-list">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                         <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+          </section>
+
+          <!-- Menu section -->
+           <section class="menu-section" id="menu">
+            <h2 class="section-title" data-i18n="menu.title">Our Menu</h2>
+            <div class="section-content">
+                <div class="menu-header">
+                    <p class="menu-description" data-i18n="menu.description">Discover our delicious selection of coffee and food items. Click "Add to Cart" to start your booking!</p>
+                    <div class="cart-summary" id="cart-summary" style="display: none;">
+                        <span id="cart-count">0</span> <span data-i18n="menu.itemsInCart">items in cart</span>
+                        <button class="view-cart-btn" onclick="showBookingModal()" data-i18n="menu.viewCart">View Cart & Book</button>
+                    </div>
+                </div>
+                <ul class="menu-list">
+                    <!-- Menu items will be loaded dynamically -->
+                </ul>
+            </div>
+         </section>
+          
+          <!-- Gallery section -->
+        <section class="gallery-section" id="gallery">
+            <h2 class="section-title" data-i18n="gallery.title">Gallery</h2>
+            <div class="section-content">
+            <ul class="gallery-list">
+                <li class="gallery-item">
+                    <img src="gallery-1.jpg" alt="Gallery" class="gallery-image">
+                </li> <li class="gallery-item">
+                    <img src="gallery-2.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                 <li class="gallery-item">
+                    <img src="gallery-3.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                 <li class="gallery-item">
+                    <img src="gallery-4.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                 <li class="gallery-item">
+                    <img src="gallery-5.jpg" alt="Gallery" class="gallery-image">
+                </li>
+                 <li class="gallery-item">
+                    <img src="gallery-6.jpg" alt="Gallery" class="gallery-image">
+                </li>
+            </ul>
+            </div>
+        </section>
+
+         <!-- Contact section -->
+         <section class="contact-section" id="contact">
+            <h2 class="section-title" data-i18n="contact.title">Contact Us</h2>
+            <div class="section-content">
+                <ul class="contact-info-list">
+                    <li class="contact-info">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                        <p>Coffee House, Mankawas, Ch. Dadri</p>
+                    </li>
+                     <li class="contact-info">
+                        <i class="fa-regular fa-envelope"></i>
+                        <p>goldcoffeeshop@gmail.com</p>
+                    </li>
+                     <li class="contact-info">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>+250 791891229</p>
+                    </li>
+                     <li class="contact-info">
+                        <i class="fa-regular fa-clock"></i>
+                        <p>Monday - Friday: 9:00 AM - 10:00 PM</p>
+                    </li>
+                       <li class="contact-info">
+                        <i class="fa-regular fa-clock"></i>
+                        <p>Saturday: 10:00 AM - 3:00 PM</p>
+                    </li>
+                     
+                     <li class="contact-info">
+                        <i class="fa-solid fa-globe"></i>
+                        <p>www.goldcoffeeshop.com</p>
+                    </li>
+                </ul>
+
+                <div id="contact-message" class="contact-message" style="display: none;"></div>
+                <form id="contact-form" class="contact-form">
+                    <input type="text" name="name" data-i18n-placeholder="contact.name" placeholder="Your name" class="form-input" required>
+                    <input type="email" name="email" data-i18n-placeholder="contact.email" placeholder="Your email" class="form-input" required>
+                    <textarea name="message" data-i18n-placeholder="contact.message" placeholder="Your message" class="form-input" required></textarea>
+                    <button type="submit" class="submit-button" id="submit-btn" data-i18n="contact.sendMessage">Submit</button>
+                </form>
+            </div>
+         </section>
+
+         <!-- Footer section -->
+         <footer class="footer-section">
+            <div class="section-content">
+            <p class="copyright-text" data-i18n="footer.copyright">© 2024 Novaterra Coffee. All rights reserved.</p>
+
+           <div class="social-link-list">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                         <a href="#" class="social-link"><i class="fab fa-x-twitter"></i></a>
+                         </div>
+
+                    <p class="policy-text">
+                        <a href="#" class="policy-link">Privacy policy</a>
+                        <span class="separator">•</span>
+                        <a href="#" class="policy-link">Refund policy</a>
+                        <span class="separator">•</span>
+                        <a href="/admin-login" class="policy-link admin-link" title="Admin Access (or press Ctrl+Shift+A)">Admin</a>
+                    </p>
+            </div>
+         </footer>
+    </main>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" title="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Enhanced Booking Modal -->
+    <div id="booking-modal" class="booking-modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="booking-modal-title" data-i18n="booking.title">Complete Your Booking</h2>
+                <div class="booking-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-label" data-i18n="booking.cartSummary">Cart Summary</span>
+                    </div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-label" data-i18n="booking.bookingDetails">Booking Details</span>
+                    </div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Confirmation</span>
+                    </div>
+                </div>
+                <span class="close-modal" onclick="hideBookingModal()">&times;</span>
+            </div>
+
+            <div class="modal-body">
+                <!-- Step 1: Review Order -->
+                <div id="step-1" class="booking-step active">
+                    <div class="step-content">
+                        <h3>Review Your Order</h3>
+                        <div id="cart-items" class="cart-items">
+                            <!-- Cart items will be populated here -->
+                        </div>
+                        <div class="cart-summary">
+                            <div class="summary-row">
+                                <span>Subtotal:</span>
+                                <span id="cart-subtotal">$0.00</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total:</span>
+                                <span id="cart-total">$0.00</span>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn-secondary" onclick="hideBookingModal()" data-i18n="booking.cancel">Cancel</button>
+                            <button type="button" class="btn-primary" onclick="nextStep(2)">Proceed to Booking</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Booking Details -->
+                <div id="step-2" class="booking-step">
+                    <div class="step-content">
+                        <h3>Booking Information</h3>
+                        <form id="booking-form" class="booking-form">
+                            <div class="form-section">
+                                <h4>Contact Information</h4>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="customerName" data-i18n="booking.customerName">Customer Name</label>
+                                        <input type="text" id="customerName" name="customerName" required>
+                                        <div class="error-message" id="customerName-error"></div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="customerEmail" data-i18n="booking.email">Email Address</label>
+                                        <input type="email" id="customerEmail" name="customerEmail" required>
+                                        <div class="error-message" id="customerEmail-error"></div>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="customerPhone" data-i18n="booking.phone">Phone Number</label>
+                                        <input type="tel" id="customerPhone" name="customerPhone" placeholder="+1 (555) 123-4567">
+                                        <div class="error-message" id="customerPhone-error"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h4>Booking Schedule</h4>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="bookingDate" data-i18n="booking.bookingDate">Booking Date</label>
+                                        <input type="date" id="bookingDate" name="bookingDate" required>
+                                        <div class="error-message" id="bookingDate-error"></div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bookingTime" data-i18n="booking.bookingTime">Booking Time</label>
+                                        <select id="bookingTime" name="bookingTime" required>
+                                            <option value="">Select Time</option>
+                                            <option value="08:00">8:00 AM</option>
+                                            <option value="08:30">8:30 AM</option>
+                                            <option value="09:00">9:00 AM</option>
+                                            <option value="09:30">9:30 AM</option>
+                                            <option value="10:00">10:00 AM</option>
+                                            <option value="10:30">10:30 AM</option>
+                                            <option value="11:00">11:00 AM</option>
+                                            <option value="11:30">11:30 AM</option>
+                                            <option value="12:00">12:00 PM</option>
+                                            <option value="12:30">12:30 PM</option>
+                                            <option value="13:00">1:00 PM</option>
+                                            <option value="13:30">1:30 PM</option>
+                                            <option value="14:00">2:00 PM</option>
+                                            <option value="14:30">2:30 PM</option>
+                                            <option value="15:00">3:00 PM</option>
+                                            <option value="15:30">3:30 PM</option>
+                                            <option value="16:00">4:00 PM</option>
+                                            <option value="16:30">4:30 PM</option>
+                                            <option value="17:00">5:00 PM</option>
+                                            <option value="17:30">5:30 PM</option>
+                                            <option value="18:00">6:00 PM</option>
+                                        </select>
+                                        <div class="error-message" id="bookingTime-error"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h4>Additional Information</h4>
+                                <div class="form-group">
+                                    <label for="notes">Special Requests or Notes</label>
+                                    <textarea id="notes" name="notes" rows="3" placeholder="Any dietary restrictions, special requests, or additional notes..."></textarea>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="step-actions">
+                            <button type="button" class="btn-secondary" onclick="previousStep(1)">Back to Order</button>
+                            <button type="button" class="btn-primary" onclick="reviewBooking()">Review Booking</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Confirmation -->
+                <div id="step-3" class="booking-step">
+                    <div class="step-content">
+                        <h3>Confirm Your Booking</h3>
+                        <div class="booking-summary">
+                            <div class="summary-section">
+                                <h4>Order Summary</h4>
+                                <div id="final-order-items" class="final-order-items">
+                                    <!-- Final order items will be populated here -->
+                                </div>
+                                <div class="final-total">
+                                    <strong>Total: <span id="final-total-amount">$0.00</span></strong>
+                                </div>
+                            </div>
+
+                            <div class="summary-section">
+                                <h4>Booking Details</h4>
+                                <div class="booking-info">
+                                    <div class="info-row">
+                                        <span class="label">Name:</span>
+                                        <span id="confirm-name">-</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <span class="label">Email:</span>
+                                        <span id="confirm-email">-</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <span class="label">Phone:</span>
+                                        <span id="confirm-phone">-</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <span class="label">Date:</span>
+                                        <span id="confirm-date">-</span>
+                                    </div>
+                                    <div class="info-row">
+                                        <span class="label">Time:</span>
+                                        <span id="confirm-time">-</span>
+                                    </div>
+                                    <div class="info-row" id="confirm-notes-row" style="display: none;">
+                                        <span class="label">Notes:</span>
+                                        <span id="confirm-notes">-</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step-actions">
+                            <button type="button" class="btn-secondary" onclick="previousStep(2)">Back to Details</button>
+                            <button type="button" class="btn-primary" id="final-submit-btn" onclick="submitBooking()">Confirm Booking</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Success Step -->
+                <div id="step-success" class="booking-step">
+                    <div class="step-content success-content">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Booking Confirmed!</h3>
+                        <div class="success-details">
+                            <p>Your booking has been successfully confirmed.</p>
+                            <div class="booking-id">
+                                <strong>Booking ID: <span id="success-booking-id">-</span></strong>
+                            </div>
+                            <div class="success-info">
+                                <p>We'll send you a confirmation email shortly with all the details.</p>
+                                <p>Thank you for choosing Novaterra Coffee Shop!</p>
+                            </div>
+                        </div>
+
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" onclick="closeBookingSuccess()">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Linking Swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Linking i18n and theme scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/i18n-theme.js"></script>
+    <script src="js/demo-features.js"></script>
+
+    <!-- Linking custom script -->
+    <script src="script.js"></script>
+</body>
+</html>

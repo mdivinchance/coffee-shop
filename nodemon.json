@@ -1,0 +1,24 @@
+{
+  "watch": [
+    "backend/",
+    "*.js",
+    "*.html",
+    "*.css",
+    ".env"
+  ],
+  "ignore": [
+    "node_modules/",
+    "backend/public/uploads/",
+    "*.log",
+    "*.md"
+  ],
+  "ext": "js,json,html,css,env",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "delay": 1000,
+  "verbose": true,
+  "restartable": "rs",
+  "colours": true,
+  "legacyWatch": false
+}

@@ -1,0 +1,660 @@
+/* ===== THEME SYSTEM CSS ===== */
+
+/* Light Theme (Default) */
+.light-theme {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-tertiary: #e9ecef;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-muted: #adb5bd;
+    --border-color: #dee2e6;
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    --shadow-medium: rgba(0, 0, 0, 0.15);
+    --shadow-heavy: rgba(0, 0, 0, 0.25);
+    
+    /* Coffee theme colors remain the same */
+    --primary-color: #3b141c;
+    --secondary-color: #f3961c;
+    --accent-color: #8B4513;
+    --success-color: #28a745;
+    --error-color: #dc3545;
+    --warning-color: #ffc107;
+}
+
+/* Dark Theme */
+.dark-theme {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #404040;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --text-muted: #999999;
+    --border-color: #555555;
+    --shadow-light: rgba(255, 255, 255, 0.1);
+    --shadow-medium: rgba(255, 255, 255, 0.15);
+    --shadow-heavy: rgba(255, 255, 255, 0.25);
+    
+    /* Adjusted coffee theme colors for dark mode */
+    --primary-color: #5a1f2a;
+    --secondary-color: #ffb347;
+    --accent-color: #cd853f;
+    --success-color: #40c057;
+    --error-color: #fa5252;
+    --warning-color: #ffd43b;
+}
+
+/* Theme Transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Apply theme colors to elements */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* Navigation theming */
+.navbar {
+    background: var(--primary-color);
+}
+
+.dark-theme .navbar {
+    background: linear-gradient(135deg, var(--primary-color), #2a0f15);
+}
+
+/* Hero section theming */
+.hero-section {
+    background: var(--primary-color);
+}
+
+.dark-theme .hero-section {
+    background: linear-gradient(135deg, var(--primary-color), #1a0a0d);
+}
+
+/* Section backgrounds */
+.about-section,
+.menu-section,
+.gallery-section {
+    background-color: var(--bg-primary);
+}
+
+.contact-section {
+    background-color: var(--light-pink-color);
+    color: #252525;
+}
+
+.dark-theme .about-section,
+.dark-theme .menu-section,
+.dark-theme .gallery-section {
+    background-color: var(--bg-secondary);
+}
+
+.dark-theme .contact-section {
+    background-color: var(--bg-secondary) !important;
+    color: var(--white-color) !important;
+}
+
+/* Card and menu item theming */
+.menu-item,
+.contact-card,
+.about-card {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px var(--shadow-light);
+}
+
+.dark-theme .menu-item,
+.dark-theme .contact-card,
+.dark-theme .about-card {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+}
+
+/* Form elements theming */
+input, textarea, select {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.dark-theme input,
+.dark-theme textarea,
+.dark-theme select {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(243, 150, 28, 0.25);
+}
+
+/* Button theming */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--text-primary);
+}
+
+/* Footer theming */
+.footer-section {
+    background-color: var(--dark-color) !important;
+    color: var(--white-color) !important;
+}
+
+.dark-theme .footer-section {
+    background-color: #0f0f0f !important;
+    color: var(--white-color) !important;
+}
+
+/* Footer text elements */
+.footer-section .copyright-text,
+.footer-section .social-link,
+.footer-section .policy-link,
+.footer-section .policy-text {
+    color: var(--white-color) !important;
+}
+
+.footer-section .policy-text .separator {
+    color: var(--white-color) !important;
+}
+
+/* Footer hover effects */
+.footer-section .social-link:hover,
+.footer-section .policy-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+.footer-section .admin-link {
+    color: var(--white-color) !important;
+    opacity: 0.7;
+}
+
+.footer-section .admin-link:hover {
+    color: var(--secondary-color) !important;
+    opacity: 1;
+}
+
+/* Ensure footer visibility in both themes */
+.light-theme .footer-section {
+    background-color: #252525 !important;
+    border-top: 1px solid #333;
+}
+
+.dark-theme .footer-section {
+    background-color: #0f0f0f !important;
+    border-top: 1px solid #333;
+}
+
+/* Footer social icons */
+.footer-section .social-link i {
+    color: var(--white-color) !important;
+    transition: color 0.3s ease;
+}
+
+.footer-section .social-link:hover i {
+    color: var(--secondary-color) !important;
+}
+
+/* Override any conflicting styles */
+.footer-section * {
+    color: var(--white-color) !important;
+}
+
+.footer-section .social-link:hover,
+.footer-section .policy-link:hover,
+.footer-section .admin-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+/* Ensure footer background is always dark */
+body .footer-section {
+    background: #252525 !important;
+    color: white !important;
+}
+
+body.dark-theme .footer-section {
+    background: #0f0f0f !important;
+    color: white !important;
+}
+
+/* ===== I18N & THEME CONTROLS STYLING ===== */
+
+.i18n-theme-controls {
+    position: relative;
+    display: inline-block;
+    margin-left: 10px;
+    z-index: 1000;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.controls-toggle {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--white-color);
+    font-size: 1.1rem;
+    border: 2px solid transparent;
+}
+
+.controls-toggle:hover {
+    background: var(--secondary-color);
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.controls-panel {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 220px;
+    box-shadow: 0 8px 25px var(--shadow-heavy);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+.controls-panel.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.controls-panel::before {
+    content: '';
+    position: absolute;
+    right: 15px;
+    top: -8px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid var(--bg-primary);
+}
+
+.control-group {
+    margin-bottom: 15px;
+}
+
+.control-group:last-child {
+    margin-bottom: 0;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+}
+
+.language-selector {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.language-selector:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme-toggle-btn {
+    position: relative;
+    width: 50px;
+    height: 26px;
+    background: var(--border-color);
+    border: none;
+    border-radius: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.theme-toggle-btn::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 22px;
+    height: 22px;
+    background: white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle-btn.dark::before {
+    transform: translateX(24px);
+    background: #333;
+}
+
+.theme-toggle-btn.light {
+    background: var(--secondary-color);
+}
+
+.theme-toggle-btn.dark {
+    background: var(--primary-color);
+}
+
+.theme-toggle-btn i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.light-icon {
+    left: 6px;
+    color: #ffa500;
+}
+
+.dark-icon {
+    right: 6px;
+    color: #87ceeb;
+}
+
+.theme-toggle-btn.light .dark-icon,
+.theme-toggle-btn.dark .light-icon {
+    opacity: 0.3;
+}
+
+.theme-label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .i18n-theme-controls {
+        margin-left: 5px;
+    }
+
+    .controls-panel {
+        right: -10px;
+        min-width: 200px;
+        padding: 15px;
+    }
+
+    .controls-toggle {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .controls-panel::before {
+        right: 20px;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .controls-toggle {
+        border: 2px solid var(--text-primary);
+    }
+    
+    .controls-panel {
+        border: 2px solid var(--text-primary);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+
+    .controls-toggle:hover {
+        transform: none;
+    }
+}
+
+/* Additional theme-specific styling */
+.dark-theme .menu-item:hover {
+    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .contact-form input:focus,
+.dark-theme .contact-form textarea:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 179, 71, 0.25);
+}
+
+/* Contact section text visibility */
+.contact-section h2,
+.contact-section .section-title {
+    color: var(--text-primary) !important;
+}
+
+.dark-theme .contact-section h2,
+.dark-theme .contact-section .section-title {
+    color: var(--white-color) !important;
+}
+
+/* Contact info list styling */
+.contact-section .contact-info-list .contact-info {
+    color: var(--text-primary);
+}
+
+.dark-theme .contact-section .contact-info-list .contact-info {
+    color: var(--white-color) !important;
+}
+
+.dark-theme .contact-section .contact-info-list .contact-info p {
+    color: var(--white-color) !important;
+}
+
+.dark-theme .contact-section .contact-info-list .contact-info i {
+    color: var(--secondary-color) !important;
+}
+
+/* Contact form styling */
+.dark-theme .contact-section .contact-form input,
+.dark-theme .contact-section .contact-form textarea {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--white-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+.dark-theme .contact-section .contact-form input::placeholder,
+.dark-theme .contact-section .contact-form textarea::placeholder {
+    color: var(--text-muted) !important;
+}
+
+/* Contact form button */
+.dark-theme .contact-section .submit-button {
+    background-color: var(--primary-color) !important;
+    color: var(--white-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.dark-theme .contact-section .submit-button:hover {
+    background-color: var(--secondary-color) !important;
+}
+
+/* Comprehensive contact section dark mode styling */
+.dark-theme .contact-section * {
+    color: var(--white-color) !important;
+}
+
+.dark-theme .contact-section .section-title {
+    color: var(--white-color) !important;
+    font-weight: bold;
+}
+
+.dark-theme .contact-section .contact-info i {
+    color: var(--secondary-color) !important;
+}
+
+.dark-theme .contact-section .contact-info p {
+    color: var(--white-color) !important;
+}
+
+/* Contact message styling */
+.dark-theme .contact-section .contact-message {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--white-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Override any inherited styles */
+.dark-theme .contact-section,
+.dark-theme .contact-section .section-content,
+.dark-theme .contact-section .contact-info-list,
+.dark-theme .contact-section .contact-form {
+    color: var(--white-color) !important;
+}
+
+/* Booking modal theming */
+.dark-theme .booking-modal .modal-content {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+.dark-theme .booking-step {
+    background-color: var(--bg-tertiary);
+}
+
+/* Gallery theming */
+.dark-theme .gallery-item {
+    border: 1px solid var(--border-color);
+}
+
+.dark-theme .gallery-item:hover {
+    box-shadow: 0 8px 25px var(--shadow-medium);
+}
+
+/* Back to top button theming */
+.dark-theme .back-to-top {
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.dark-theme .back-to-top:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Ensure back to top button doesn't overlap footer */
+.back-to-top {
+    bottom: 80px !important;
+}
+
+@media (max-width: 768px) {
+    .back-to-top {
+        bottom: 70px !important;
+    }
+}
+
+/* Navigation integration styling */
+.nav-menu .i18n-theme-controls {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.nav-menu .i18n-theme-controls .controls-toggle {
+    margin: 0;
+}
+
+/* Mobile navigation adjustments */
+@media (max-width: 768px) {
+    .nav-menu .i18n-theme-controls {
+        margin-left: 0;
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    .nav-menu .i18n-theme-controls .controls-panel {
+        right: 50%;
+        transform: translateX(50%) translateY(-10px);
+    }
+
+    .nav-menu .i18n-theme-controls .controls-panel.active {
+        transform: translateX(50%) translateY(0);
+    }
+
+    .nav-menu .i18n-theme-controls .controls-panel::before {
+        right: 50%;
+        transform: translateX(50%);
+    }
+}
+
+/* Fallback controls styling */
+.i18n-theme-controls.fallback {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.i18n-theme-controls.fallback .controls-toggle {
+    width: 50px;
+    height: 50px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 12px var(--shadow-medium);
+}
+
+.i18n-theme-controls.fallback .controls-toggle:hover {
+    background: var(--secondary-color);
+    transform: scale(1.1);
+}
+
+.i18n-theme-controls.fallback .controls-panel {
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%) translateX(20px);
+}
+
+.i18n-theme-controls.fallback .controls-panel.active {
+    transform: translateY(-50%) translateX(0);
+}
+
+.i18n-theme-controls.fallback .controls-panel::before {
+    display: none;
+}
+
+.i18n-theme-controls.fallback .controls-panel::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid var(--bg-primary);
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+}
